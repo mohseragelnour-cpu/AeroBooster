@@ -1,5 +1,7 @@
 # AeroBooster — open solar-thermal cooking and heating
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24415270.svg)](https://doi.org/10.5281/zenodo.24415270)
+
 Design studies, simulation models, an interactive scenario simulator, the P1-B bench prototype build pack
 and the Rev B tracked trough collector for **AeroBooster**: a household and communal solar cooking and heating system
 built around a nitrate-salt heat store and a dual-window control rule.
@@ -7,7 +9,7 @@ built around a nitrate-salt heat store and a dual-window control rule.
 - Inventor: **Mohammed Abdelhameed Seragelnour Elwasela** — ORCID [0009-0005-5622-0760](https://orcid.org/0009-0005-5622-0760)
 - Filed invention: international patent application **PCT/IB2026/062276** (filed 11 November 2026),
   published openly on Zenodo: [10.5281/zenodo.24154141](https://doi.org/10.5281/zenodo.24154141) (version 1, filed documents)
-- Version 3 on Zenodo: DOI to be added when the record is published <!-- TODO: v3 DOI -->
+- This release on Zenodo: [10.5281/zenodo.24415270](https://doi.org/10.5281/zenodo.24415270) (version 3.0.0, 6 December 2026)
 - Previous release on Zenodo: [10.5281/zenodo.24250456](https://doi.org/10.5281/zenodo.24250456) (version 2, Revision B / C.3)
 - Live simulator: https://mohseragelnour-cpu.github.io/AeroBooster/
 - Humanitarian-use pledge: see [PLEDGE.md](PLEDGE.md)
@@ -113,7 +115,7 @@ Its contribution is the specific engineering integration and the documented impr
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff). The version 3 DOI will be added after the Zenodo record is published. Contact: mohseragelnour@gmail.com
+See [CITATION.cff](CITATION.cff). Version 3 DOI: [10.5281/zenodo.24415270](https://doi.org/10.5281/zenodo.24415270). Contact: mohseragelnour@gmail.com
 
 ---
 
@@ -123,7 +125,7 @@ See [CITATION.cff](CITATION.cff). The version 3 DOI will be added after the Zeno
 وقاعدة تحكم بنافذتين. يضم هذا المستودع دراسات التصميم ونماذج المحاكاة بلغة بايثون، ومحاكي
 السيناريوهات التفاعلي، ومواصفات النموذج الأولي P1.
 
-- **Zenodo:** الإصدار الأول (الوثائق المودعة) 10.5281/zenodo.24154141، والإصدار الثاني (النسخة B وC.3) 10.5281/zenodo.24250456.
+- **Zenodo:** الإصدار الأول (الوثائق المودعة) 10.5281/zenodo.24154141، والإصدار الثاني (النسخة B وC.3) 10.5281/zenodo.24250456، والإصدار الثالث 10.5281/zenodo.24415270.
 - **المحاكي على الإنترنت:** https://mohseragelnour-cpu.github.io/AeroBooster/
 - **الحالة:** كل ما هنا مصمم ومُحاكى حاسوبيًا، **ولم يُبنَ أي نموذج ولم يُقَس شيء بعد.**
 - **العلاقة بالطلب المودَع:** يصف طلب PCT/IB2026/062276 تجسيدًا بمركّز ثابت. أما النسخة B
@@ -133,7 +135,7 @@ See [CITATION.cff](CITATION.cff). The version 3 DOI will be added after the Zeno
   وخردة الحديد مع الرمل P1-X) مع قائمة الشراء ودليل التوريد؛ والمجمّع المتتبع (النسخة B) منشورًا نشرًا دفاعيًا دون
   براءة جديدة، مع اللوحات TR-00…TR-09 ومواصفة التصنيع بالعربية وقائمة شراء نموذج حوض واحد ودليل توريده، ورسمين
   تخطيطيين حاسوبيين (ليسا صور ذكاء اصطناعي) في المجلد `collector/`. الصور المولّدة بالذكاء الاصطناعي موسومة بذلك في
-  `CAPTIONS_v3.md`. سيضاف معرّف DOI للإصدار 3 بعد نشره على Zenodo.
+  `CAPTIONS_v3.md`. معرّف DOI للإصدار 3: 10.5281/zenodo.24415270.
 - **المحاكي:** افتح `simulator/index.html` في أي متصفح، يعمل دون إنترنت.
 - **التراخيص:** الكود بترخيص MIT، والوثائق والرسوم والصور بترخيص CC BY 4.0، وتعهد الاستعمال
   الإنساني في `PLEDGE.md`.

@@ -39,5 +39,5 @@ here.
 See the Contents table in `README.md`, `collector/README.md` and `prototype/README.md`.
 
 ## DOI
-Version 3 DOI: to be added after the Zenodo record is published. <!-- TODO: v3 DOI -->
+Version 3 DOI: [10.5281/zenodo.24415270](https://doi.org/10.5281/zenodo.24415270)
 Version 2: 10.5281/zenodo.24250456.
