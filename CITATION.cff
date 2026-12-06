@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "AeroBooster: open solar-thermal cooking and heating — P1-B build pack, sourcing catalogue and improvements"
+title: "AeroBooster: open solar-thermal cooking and heating — P1-B build pack, Rev B tracked trough collector and improvements"
 version: "3.0.0"
-date-released: "2026-11-17"
+date-released: "2026-12-06"
 type: software
 authors:
   - family-names: "Abdelhameed Seragelnour Elwasela"
@@ -22,6 +22,8 @@ keywords:
   - sensible heat storage
   - scrap iron sand storage
   - defensive publication
+  - solar tracking
+# TODO: replace with the version 3 DOI once the Zenodo record is published
 doi: "10.5281/zenodo.24250456"
 url: "https://github.com/mohseragelnour-cpu/AeroBooster"
 identifiers:
