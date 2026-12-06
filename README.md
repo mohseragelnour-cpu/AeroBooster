@@ -10,6 +10,7 @@ built around a nitrate-salt heat store and a dual-window control rule.
 - Filed invention: international patent application **PCT/IB2026/062276** (filed 11 November 2026),
   published openly on Zenodo: [10.5281/zenodo.24154141](https://doi.org/10.5281/zenodo.24154141) (version 1, filed documents)
 - This release on Zenodo: [10.5281/zenodo.24415270](https://doi.org/10.5281/zenodo.24415270) (version 3.0.0, 6 December 2026)
+- All versions (concept DOI, always resolves to the latest): [10.5281/zenodo.24154140](https://doi.org/10.5281/zenodo.24154140)
 - Previous release on Zenodo: [10.5281/zenodo.24250456](https://doi.org/10.5281/zenodo.24250456) (version 2, Revision B / C.3)
 - Live simulator: https://mohseragelnour-cpu.github.io/AeroBooster/
 - Humanitarian-use pledge: see [PLEDGE.md](PLEDGE.md)
