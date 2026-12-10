@@ -1,0 +1,9 @@
+{
+  "latest": "1.5.0",
+  "min_supported": "1.4.0",
+  "url": "https://play.google.com/store/apps/details?id=org.environbooster.app",
+  "notes": {
+    "en": "Library: P1-B, tracked trough, articles and Rev C packs that download once and open offline, with a zoomable viewer, page snapshots and share.",
+    "ar": "المكتبة: باقات النموذج P1-B والمجمّع المتتبع والمقالات والنسخة C تُنزَّل مرة وتفتح بدون إنترنت، مع عارض قابل للتكبير ولقطات للصفحات ومشاركة."
+  }
+}

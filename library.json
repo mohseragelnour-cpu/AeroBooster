@@ -1,0 +1,276 @@
+{
+ "app": "EnvironBooster",
+ "kind": "library",
+ "v": 1,
+ "repo": "mohseragelnour-cpu/AeroBooster",
+ "generated": "2026-12-10",
+ "cdn": "https://cdn.jsdelivr.net/gh/{repo}@{ref}/{path}",
+ "raw": "https://raw.githubusercontent.com/{repo}/{ref}/{path}",
+ "packs": [
+  {
+   "id": "p1b",
+   "icon": "🧪",
+   "title": {
+    "en": "P1-B bench prototype – build pack",
+    "ar": "النموذج المصغّر P1-B – باقة البناء"
+   },
+   "desc": {
+    "en": "Drawings, manufacturing guide, sourcing catalogue and purchase list for the 12-litre bench heat store.",
+    "ar": "الرسومات ودليل التصنيع وكتالوج المشتريات وقائمة الشراء للمخزن الحراري المصغّر 12 لترًا."
+   },
+   "files": [
+    {
+     "path": "drawings/AeroBooster_P1B_Drawings.pdf",
+     "title": {
+      "en": "Engineering drawings",
+      "ar": "الرسومات الهندسية"
+     },
+     "kind": "pdf",
+     "size": 1964118,
+     "sha256": "00a0f9cdaa3387e2c54e480bbccbd335d38b99593344458fd286c7ebfca7f09f",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "prototype/p1b/AeroBooster_P1B_Manufacturing.pdf",
+     "title": {
+      "en": "Manufacturing guide",
+      "ar": "دليل التصنيع"
+     },
+     "kind": "pdf",
+     "size": 194176,
+     "sha256": "b66eb917cf00a2480fa80bc199dd582efa0b9cf1cf0c7994e0c9d59879994d8e",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "prototype/p1b/AeroBooster_P1B_Sourcing_Catalogue.pdf",
+     "title": {
+      "en": "Sourcing catalogue",
+      "ar": "كتالوج المشتريات"
+     },
+     "kind": "pdf",
+     "size": 276378,
+     "sha256": "5e12b74557e0cd5d785a194f21950c9c0f94a406f8924e0ba9cb564ffa311fe8",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "prototype/p1b/AeroBooster_P1B_Purchase_List.xlsx",
+     "title": {
+      "en": "Purchase list (spreadsheet)",
+      "ar": "قائمة الشراء (جدول)"
+     },
+     "kind": "sheet",
+     "size": 12935,
+     "sha256": "366f499344aa1323f04994727f45dd7c1efc332c5efd1fc1a519b8a7fad16594",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "prototype/p1b/AeroBooster_P1B_Catalogue_source.zip",
+     "title": {
+      "en": "Catalogue source files",
+      "ar": "ملفات مصدر الكتالوج"
+     },
+     "kind": "archive",
+     "size": 93796,
+     "sha256": "717f728875afec70cfb3bdaf093ae4826f8c9037d199461e5eb3a84c2c3d1781",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    }
+   ]
+  },
+  {
+   "id": "trough",
+   "icon": "☀️",
+   "title": {
+    "en": "Rev B tracked trough collector – build pack",
+    "ar": "المجمّع المتتبع (النسخة B) – باقة البناء"
+   },
+   "desc": {
+    "en": "3D schematic, receiver section, drawings TR-00…TR-09, Arabic manufacturing guide, sourcing catalogue and purchase list.",
+    "ar": "المخطط ثلاثي الأبعاد ومقطع المستقبِل والرسومات TR-00…TR-09 ودليل التصنيع بالعربية وكتالوج المشتريات وقائمة الشراء."
+   },
+   "files": [
+    {
+     "path": "collector/schematics/AeroBooster_RevB_Trough_Schematic_3D.svg",
+     "title": {
+      "en": "Trough schematic (3D)",
+      "ar": "مخطط الحوض (ثلاثي الأبعاد)"
+     },
+     "kind": "image",
+     "size": 85902,
+     "sha256": "906a8d4ae29e43932a16330f6c0b136ca79d36230346575276e2d52da2ac55ab",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "collector/schematics/AeroBooster_RevB_Receiver_Section.svg",
+     "title": {
+      "en": "Receiver cross-section",
+      "ar": "مقطع المستقبِل"
+     },
+     "kind": "image",
+     "size": 14741,
+     "sha256": "f42d2c4c72a192e7618a4b88f2cf35255d9a29476f6b7fb0f5a37739b2c22bf6",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "collector/AeroBooster_RevB_Trough_Drawings.pdf",
+     "title": {
+      "en": "Drawings TR-00…TR-09",
+      "ar": "الرسومات TR-00…TR-09"
+     },
+     "kind": "pdf",
+     "size": 253897,
+     "sha256": "e8d03adc06cb0f186d71bfa7d562f954a754cc71051cde2bd15c711a5c40cbe9",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "collector/AeroBooster_RevB_Trough_Manufacturing_AR.pdf",
+     "title": {
+      "en": "Manufacturing guide (Arabic)",
+      "ar": "دليل التصنيع (عربي)"
+     },
+     "kind": "pdf",
+     "size": 328221,
+     "sha256": "1c25d5b7e0540b4af4514af694b185db4c60ffd2cc5bb3ee1d2a2e041fc18bd1",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "collector/AeroBooster_Trough_Prototype_Sourcing_Catalogue.pdf",
+     "title": {
+      "en": "Sourcing catalogue",
+      "ar": "كتالوج المشتريات"
+     },
+     "kind": "pdf",
+     "size": 572402,
+     "sha256": "63c8941b9d3ef6b5c7f2f6abe7e836ef3c44a7934d2c4534339273ab146b1ab0",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "collector/AeroBooster_Trough_Prototype_Purchase_List.xlsx",
+     "title": {
+      "en": "Purchase list (spreadsheet)",
+      "ar": "قائمة الشراء (جدول)"
+     },
+     "kind": "sheet",
+     "size": 38968,
+     "sha256": "86b6d4cbd5b319f16ac189cd927d3bed4bd79681b6fa031685b3595b799677ce",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "collector/AeroBooster_RevB_Trough_source.zip",
+     "title": {
+      "en": "Drawing source files",
+      "ar": "ملفات مصدر الرسومات"
+     },
+     "kind": "archive",
+     "size": 66899,
+     "sha256": "3c21963a25ab49226e4c1d74ab6e347be5b0b39d5bcfbfcd716ccb0458db4ae6",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    }
+   ]
+  },
+  {
+   "id": "articles",
+   "icon": "📰",
+   "title": {
+    "en": "Articles and design studies",
+    "ar": "المقالات ودراسات التصميم"
+   },
+   "desc": {
+    "en": "Revision B article in English and Arabic, improvements over prior art, and the v2 Rev B drawings.",
+    "ar": "مقال النسخة B بالإنجليزية والعربية، والتحسينات على الفن السابق، ورسومات الإصدار الثاني."
+   },
+   "files": [
+    {
+     "path": "articles/AeroBooster_revB_article_AR_2026-11-15.pdf",
+     "title": {
+      "en": "Revision B article (Arabic)",
+      "ar": "مقال النسخة B (عربي)"
+     },
+     "kind": "pdf",
+     "size": 292111,
+     "sha256": "3a3822e6d40e542bdbf122e5c2f224398f3027f9e3efae7328e4daee631a4f91",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "articles/AeroBooster_revB_article_2026-11-15.pdf",
+     "title": {
+      "en": "Revision B article (English)",
+      "ar": "مقال النسخة B (إنجليزي)"
+     },
+     "kind": "pdf",
+     "size": 170305,
+     "sha256": "37c404fbf782b989ca7ede237caac901f8cc496fe0e6f0456cbabbfec8ccd11c",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "articles/AeroBooster_Improvements_over_PriorArt.pdf",
+     "title": {
+      "en": "Improvements over prior art",
+      "ar": "التحسينات على الفن السابق"
+     },
+     "kind": "pdf",
+     "size": 78519,
+     "sha256": "3cea8ec1557291b5b64e85dbbcddd8f70b6a3cf62d006efa6df0cf5b1c9a8c95",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "drawings/AeroBooster_v2B_drawings_2026-11-15.pdf",
+     "title": {
+      "en": "Version 2 – Revision B drawings",
+      "ar": "رسومات الإصدار 2 – النسخة B"
+     },
+     "kind": "pdf",
+     "size": 114446,
+     "sha256": "a33509c32e98e521b7ab9e02647d32860b755191141f7e676927ccbc2ec38e10",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    }
+   ]
+  },
+  {
+   "id": "revc",
+   "icon": "🔆",
+   "title": {
+    "en": "Revision C – PV charging study",
+    "ar": "النسخة C – دراسة الشحن بالألواح"
+   },
+   "desc": {
+    "en": "Charts of the photovoltaic-charged store: service over the year and store temperature.",
+    "ar": "رسوم المخزن المشحون بالألواح الكهروضوئية: الخدمة على مدار السنة وحرارة المخزن."
+   },
+   "files": [
+    {
+     "path": "revC/chart_service.png",
+     "title": {
+      "en": "Service over the year",
+      "ar": "الخدمة على مدار السنة"
+     },
+     "kind": "image",
+     "size": 70436,
+     "sha256": "3d4c985811924a962d5bf42772e36e7f7d4046705c98289450253792e4f229db",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "revC/chart_store_year.png",
+     "title": {
+      "en": "Store temperature over the year",
+      "ar": "حرارة المخزن عبر السنة"
+     },
+     "kind": "image",
+     "size": 145963,
+     "sha256": "bf7037f21f792730b139d02d168015737e844218971acbdefda33a7a651b3fb2",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    },
+    {
+     "path": "revC/README.md",
+     "title": {
+      "en": "Study notes",
+      "ar": "ملاحظات الدراسة"
+     },
+     "kind": "text",
+     "size": 1369,
+     "sha256": "c9fd49b4414a4fc129b7c4c7fa9e3c6f7abeca328ffa1e4991e3bd1012db37d1",
+     "ref": "bbedec26f3ede9b6d223515b876b1f6bca7ff7ad"
+    }
+   ]
+  }
+ ]
+}
